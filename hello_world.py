@@ -1,0 +1,1 @@
+print('¡Hola, mundo! Soy Naranja, tu asistente autónomo.')
